@@ -15,6 +15,17 @@ composer require flexext/flexext-eaa-guard-lite
 php craft plugin/install flexext-eaa-guard-lite
 ```
 
+
+## Craft 5 Control Panel Screenshots
+
+### Craft 5 Control Panel — Entry WCAG 2.2 AA Scanner
+
+![Craft 5 Control Panel — Entry WCAG 2.2 AA Scanner](screenshots/01-eaa-guard-lite-scanner.png)
+
+### Craft 5 Control Panel — Accessibility Statement & Settings
+
+![Craft 5 Control Panel — Accessibility Statement & Settings](screenshots/02-eaa-guard-lite-settings-statement.png)
+
 ## Need Binary PDF/UA Asset Auditing, 1-Click Auto-Fix & Save Gatekeeper?
 
 Upgrade to **[FlexExt EAA & WCAG 2.2 Guard Pro](https://flexext.dev/en-gb/product/craft-cms-eaa-wcag-accessibility-guard-pro)** for:
